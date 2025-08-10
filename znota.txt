@@ -1,0 +1,16 @@
+
+
+site das imagens free: https://commons.wikimedia.org/wiki/Main_Page
+
+====== analogia nest mundo real ======
+
+module: caixa contendo controler + services
+
+controler: imagem do servico
+
+service: 95% da regra de negocio
+
+
+====== atualizar tabelas no banco ======
+1. atualizar o prisma/schema.prisma
+2. npx prisma migrate dev --name add-power-to-hero
